@@ -203,6 +203,9 @@ namespace rage
     void pack_fmt_args(FmtArg* out, const AimRecord* target, const AimRecord* cand);
     unsigned int score_candidate(AimRecord* rec);
 
+    // 0x1D7E00 (hitscan.cpp) - structural recomp, see the file header
+    unsigned int hitscan_evaluate(int ctx, int* list);
+
     // ---- antiaim (antiaim.cpp) ----
     void run_jitter();              // jitter branch of 0x1C3DC0
 } // namespace rage
