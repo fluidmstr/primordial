@@ -150,8 +150,8 @@ namespace rage
         uint8_t  use_score_b;      // 0x228
         uint32_t d22c;             // 0x22C..0x250
         uint32_t d230;
-        uint32_t d234;
-        uint32_t d238;
+        float    d234;             // 0x234 (score baseline, stored as float bits)
+        float    d238;             // 0x238 (score falloff value)
         uint32_t d23c;
         uint32_t d240;
         uint32_t d244;
@@ -197,6 +197,11 @@ namespace rage
 
     // 0x1DBA70: returns 0/1; writes the "boosted" byte at out + 0x2A4 and the chosen record to out
     uint8_t boost_accuracy(uint8_t* out, AimRecord* target);
+
+    // 0x1D6300 / 0x1D7990 (aimbot_score.cpp)
+    struct FmtArg { uint32_t value; uint32_t pad; uint32_t type; }; // {value, pad, type: 2=f32 10=i32 8=u8}
+    void pack_fmt_args(FmtArg* out, const AimRecord* target, const AimRecord* cand);
+    unsigned int score_candidate(AimRecord* rec);
 
     // ---- antiaim (antiaim.cpp) ----
     void run_jitter();              // jitter branch of 0x1C3DC0
