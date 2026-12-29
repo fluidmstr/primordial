@@ -38,6 +38,8 @@ menu toggle key: `window toggle key` from the config (default `Ins`).
     src\raw_*_slots.cpp       thunk slots (130 inlined-import + 279 func_0x)
     src\raw\all_stubs.c       naked trampolines + c stubs for the corpus objects
     src\raw\all_cpp.lib       recompiled corpus objects (linked whole)
+    src\rage\                 readable recomp of rage (tickbase/aimbot/antiaim) - NOT built, reading
+                              material only (live code is the image + all_cpp.lib)
     src\injector\main.cpp     terminal injector (reserve base, LoadLibraryW)
     src\loader\               original loader tables: ImportTable, InlinedImports, AddressTable,
                               InlinedAddresses, Patches, Network, Image, mh\MinHook.h
