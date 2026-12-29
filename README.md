@@ -62,3 +62,5 @@ legacykil3r
 prod. deepseek mafia
 
 prod. by deepseek 4.1 flash 1214 / ai slop warning / 278 hours unpaid / no food / retardocode prod / $$$ deepseek mafia $$$
+
+this probably will never be updated, do not open issues, i dont give a fuck
